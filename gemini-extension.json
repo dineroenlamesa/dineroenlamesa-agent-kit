@@ -1,0 +1,11 @@
+{
+  "name": "dineroenlamesa",
+  "version": "1.0.0",
+  "description": "Live perp DEX trading costs and funding, open airdrop campaigns and crypto cards ranked by what they give back, each figure with its time and source. By Dinero en la Mesa.",
+  "mcpServers": {
+    "dineroenlamesa": {
+      "httpUrl": "https://dineroenlamesa.com/agents/mcp?c=gemini"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
